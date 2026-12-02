@@ -19,7 +19,7 @@ env:
 jobs:
   find_exercise:
     name: Encontrar Issue do Exercício
-    uses: skills/exercise-toolkit/.github/workflows/find-exercise-issue.yml@v0.8.1
+    uses: skills/exercise-toolkit/.github/workflows/find-exercise-issue.yml@v0.9.3
 
   check_step_work:
     name: Verificar trabalho do passo
@@ -38,7 +38,7 @@ jobs:
         with:
           repository: skills/exercise-toolkit
           path: exercise-toolkit
-          ref: v0.8.1
+          ref: v0.9.3
 
       - name: Encontrar último comentário
         id: find-last-comment
@@ -130,7 +130,7 @@ jobs:
         with:
           repository: skills/exercise-toolkit
           path: exercise-toolkit
-          ref: v0.8.1
+          ref: v0.9.3
 
       - name: Criar comentário - passo concluído
         uses: GrantBirki/comment@v2.1.1

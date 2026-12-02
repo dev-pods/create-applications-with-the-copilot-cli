@@ -47,3 +47,6 @@ package-lock.json
 .eslintcache
 dist/
 build/
+
+# Cache local do Impeccable
+.impeccable/hook.cache.json

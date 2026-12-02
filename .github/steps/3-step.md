@@ -49,7 +49,7 @@ O Copilot coding agent irá:
 - Salvar e compartilhar suas sessões de desenvolvimento usando `/share`
 
 > [!IMPORTANT]
-> Se você reiniciou seu codespace, pode ser necessário executar `copilot --allow-all --enable-all-github-mcp-tools` e, em seguida, autenticar-se novamente com o GitHub executando `!gh auth login` de dentro da sessão do Copilot CLI.
+> Se você reiniciou seu codespace, pode ser necessário executar `copilot --allow-all --enable-all-github-mcp-tools` e, em seguida, usar `/login` dentro da sessão do Copilot CLI para se autenticar novamente.
 
 > [!NOTE]
 > A opção `--allow-all` no Copilot CLI habilita todas as permissões de uma vez:

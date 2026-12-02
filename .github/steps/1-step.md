@@ -26,7 +26,7 @@ O GitHub Copilot CLI é uma **aplicação standalone de terminal** que leva o po
   - A duração da sessão
   - O total de linhas de código editadas
    - Um detalhamento do uso de tokens por modelo
-- `/share [file|gist] [path]` - Compartilha a sessão em arquivo markdown ou GitHub gist
+- `/share [file|gist] [path]` - Compartilha a sessão em arquivo Markdown ou GitHub gist
 - Criar **custom agents** para codificar prompts e fluxos de trabalho especializados
 - Delegar tarefas ao **Copilot coding agent** usando o comando `/delegate`
 
@@ -48,7 +48,7 @@ Para instalar o Copilot CLI, você precisa de:
 
 - Node.js versão 22 ou posterior
 - npm versão 10 ou posterior
-- Uma assinatura ativa do GitHub Copilot (Pro, Pro+, Business ou Enterprise)
+- Um plano ativo do GitHub Copilot (Free, Pro, Pro+, Business ou Enterprise)
 
 #### Issue Templates
 
@@ -65,8 +65,8 @@ Issue templates ajudam a manter a consistência quando membros da equipe criam i
 - [GitHub Copilot CLI 101](https://github.blog/ai-and-ml/github-copilot-cli-101-how-to-use-github-copilot-from-the-command-line/)
 
 > [!IMPORTANT]
-> Se você reiniciou seu codespace, pode ser necessário executar `copilot --allow-all` e depois autenticar com o GitHub novamente executando `!gh auth login` no seu terminal,
-> ou usar `!gh auth login` de dentro da sessão do Copilot CLI.
+> Se você reiniciou seu codespace, pode ser necessário executar `copilot --allow-all` e se autenticar novamente no GitHub usando `!gh auth login` no terminal,
+> ou usar `/login` dentro da sessão do Copilot CLI.
 
 ### :keyboard: Atividade 1: Conhecendo seu ambiente de desenvolvimento
 
@@ -137,7 +137,7 @@ Issue templates ajudam a manter a consistência quando membros da equipe criam i
    > ```
 
 > [!NOTE]
-> Após executar `!gh auth login`, você receberá um link e um código de autenticação. Clique no link para abrir o GitHub no navegador e insira o código para concluir o processo de autenticação.
+> Após executar `/login`, você receberá um link e um código de autenticação. Clique no link para abrir o GitHub no navegador e insira o código para concluir o processo de autenticação.
 
 3. Explore comandos slash úteis no Copilot CLI:
    - Visualize as informações da sua sessão atual:
@@ -209,7 +209,7 @@ Issue templates ajudam a manter a consistência quando membros da equipe criam i
 - Certifique-se de que o Node.js 22+ está instalado: `node --version`
 - Se a instalação com npm falhar, tente: `sudo npm install -g @github/copilot`
 - Certifique-se de que o acesso ao GitHub Copilot está habilitado para a sua conta
-- Se a autenticação falhar, execute `copilot` e depois `!gh auth login`
+- Se a autenticação falhar, execute `copilot` e depois `/login`
 - Você também pode criar a issue pela interface do GitHub, se necessário
 
 </details>

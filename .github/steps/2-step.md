@@ -40,7 +40,7 @@ Quando você tiver tarefas maiores, pode delegá-las ao Copilot coding agent:
 > - [About custom agents](https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-custom-agents)
 
 > [!IMPORTANT]
-> Se você reiniciou seu codespace, pode ser necessário executar `copilot --allow-all --enable-all-github-mcp-tools` e, em seguida, autenticar-se novamente com o GitHub executando `!gh auth login` no Copilot CLI.
+> Se você reiniciou seu codespace, pode ser necessário executar `copilot --allow-all --enable-all-github-mcp-tools` e, em seguida, usar `/login` dentro da sessão do Copilot CLI para se autenticar novamente.
 
 ### ⌨️ Atividade: Criar uma Nova Branch para a Aplicação Calculadora
 

@@ -11,7 +11,7 @@ _Aprenda a usar o GitHub Copilot CLI, uma aplicação standalone de terminal, pa
   - Familiaridade com operações básicas de linha de comando (CLI)
   - Conhecimento básico sobre repositórios no GitHub
   - Node.js versão 22 ou superior (para a instalação do Copilot CLI)
-  - Uma assinatura do GitHub Copilot (Pro, Pro+, Business ou Enterprise)
+  - Um plano do GitHub Copilot (Free, Pro, Pro+, Business ou Enterprise)
 
 - **Duração**: Este exercício leva menos de 60 minutos para ser concluído.
 

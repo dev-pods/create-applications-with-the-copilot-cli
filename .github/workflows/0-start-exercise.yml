@@ -19,7 +19,7 @@ jobs:
     if: |
       !github.event.repository.is_template
     name: Iniciar Exercício
-    uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@v0.8.1
+    uses: skills/exercise-toolkit/.github/workflows/start-exercise.yml@v0.9.3
     with:
       exercise-title: "Crie aplicações com o Copilot CLI"
       intro-message: "Vamos começar com o GitHub Copilot CLI! Vamos aprender a usá-lo para gerenciamento de issues e construção de uma aplicação calculadora em Node.js 🚀"
@@ -43,7 +43,7 @@ jobs:
         with:
           repository: skills/exercise-toolkit
           path: exercise-toolkit
-          ref: v0.8.1
+          ref: v0.9.3
 
       - name: Criar comentário - adicionar conteúdo do passo
         uses: GrantBirki/comment@v2.1.1

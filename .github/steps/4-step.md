@@ -45,7 +45,8 @@ O Copilot CLI permite que você:
 - [GitHub Copilot as a Code Reviewer](https://docs.github.com/en/copilot/how-tos/use-copilot-agents/request-a-code-review/use-code-review)
 
 > [!IMPORTANT]
-> Se você reiniciou seu codespace, pode ser necessário executar `copilot --allow-all` e, em seguida, autenticar-se novamente com o GitHub executando `!gh auth login` no seu terminal ou de dentro da sessão do Copilot CLI.
+> Se você reiniciou seu codespace, pode ser necessário executar `copilot --allow-all` e se autenticar novamente no GitHub usando `!gh auth login` no terminal,
+> ou usar `/login` dentro da sessão do Copilot CLI.
 
 ### ⌨️ Atividade: Completar Seu Fluxo de Trabalho de Pull Request
 
@@ -78,7 +79,7 @@ O Copilot CLI permite que você:
    > "Add more operations" para que sejam fechadas automaticamente quando o merge for feito.
    > ```
 
-1. Faça merge do pull request após a revisão do Copilot ser concluída:
+4. Faça merge do pull request após a revisão do Copilot ser concluída:
 
    > ![Static Badge](https://img.shields.io/badge/CLI-Prompt-text?style=flat-square&logo=github-copilot&labelColor=8250df&color=fbefff)
    >
@@ -91,7 +92,7 @@ O Copilot CLI permite que você:
 > o GitHub fecha automaticamente essas issues. A opção squash merge mantém o histórico
 > da branch main limpo.
 
-4. Verifique se as duas issues agora estão fechadas:
+5. Verifique se as duas issues agora estão fechadas:
 
    > ![Static Badge](https://img.shields.io/badge/CLI-Prompt-text?style=flat-square&logo=github-copilot&labelColor=8250df&color=fbefff)
    >
@@ -100,7 +101,7 @@ O Copilot CLI permite que você:
    > e "Add more operations" estão agora fechadas.
    > ```
 
-5. Aguarde um momento para a Mona verificar seu trabalho, fornecer feedback e compartilhar a próxima lição.
+6. Aguarde um momento para a Mona verificar seu trabalho, fornecer feedback e compartilhar a próxima lição.
 
 > [!TIP]
 > Use `/share gist` na sua sessão do Copilot CLI para salvar a sessão do exercício GitHub Skills
