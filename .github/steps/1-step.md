@@ -77,7 +77,7 @@ Issue templates ajudam a manter a consistência quando membros da equipe criam i
    - As configurações padrão do Codespace são suficientes.
 
 > [!IMPORTANT]
-> Este ambiente do VS Code no Codespace foi simplificado para focar no uso do Copilot CLI no terminal. Você trabalhará principalmente com comandos de terminal, em vez de usar o conjunto completo de recursos do VS Code.
+> O Codespace mantém a interface padrão do VS Code. O terminal abre em uma aba para você usar o Copilot CLI, sem ocultar o Explorador nem desativar o Copilot Chat.
 
 1. Confirme que o campo **Repository** é a sua cópia do exercício, não o original, e clique no botão verde **Create Codespace**.
    - ✅ Sua cópia: `/{{full_repo_name}}`
@@ -85,7 +85,7 @@ Issue templates ajudam a manter a consistência quando membros da equipe criam i
 
 1. Aguarde um momento para o Visual Studio Code carregar.
 
-1. Vamos focar na janela completa do terminal, já que este exercício é totalmente voltado ao CLI.
+1. Use a aba do terminal para os próximos comandos. Se ela não estiver aberta, selecione **Terminal > Novo Terminal** (**New Terminal**).
 
 ### ⌨️ Atividade 2: Instalar o Copilot CLI Standalone
 
